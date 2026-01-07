@@ -8,8 +8,6 @@ The app allows users to search for any city and view:
 - Dynamic weather icons (day/night)
 - Clean and responsive UI
 
----
-
 
 ## Features
 
@@ -17,11 +15,11 @@ The app allows users to search for any city and view:
 - Smart data fetching with caching using React Query
 - Error handling with fallback to a default city
 
----
+## Live App
+
+https://weather-app-forecast7.netlify.app/
 
 ## Screenshot
 
-
-```md
-![App Screenshot](./public/screenshot.png)
+![App Screenshot](public/screenshot.png)
 
